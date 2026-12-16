@@ -1,15 +1,5 @@
-# NFL 2023 Passing  
+# Movie Collection
 
-Microsoft Power BI project analyzing 2023 NFL passing statistics through interactive dashboards and data visualizations.  
+https://docs.google.com/spreadsheets/d/15VmnBdqUDqlNOX80IuYYoA9N_qxu3P0LWJ4M6Ku1pi0/edit?usp=sharing
 
-# Classification and Clustering  
-
-Independent study completed at West Chester University focused on foundational machine learning concepts, with an emphasis on classification and clustering techniques.  
-
-# School Testing Scores  
-
-Data analytics project using Microsoft Power BI to perform ETL processes on student testing data and develop an informative performance dashboard.  
-
-# Video Game Sales  
-
-Exploratory Data Analysis (EDA) project examining video game sales trends using Python within Jupyter Notebook.  
+This collaborative project built in Google Docs documents the physical movie collection shared by my girlfriend and me. The dataset includes various attributes, such as Movie Title, Year, Runtime, Format, Genre, and Ownership. The project's original objective was to establish an organized system for tracking ownership following the combination of our individual collections. However, the scope expanded to include identifying trends and insights within the collection, particularly across categories such as genre, ownership, and format. These findings were then translated into visualizations to provide clear, accessible representations of the data and highlight patterns within the collection.
